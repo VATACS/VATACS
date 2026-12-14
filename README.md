@@ -1,4 +1,4 @@
-![V.A.T.A.C.S. — Visual Aid Tools And Character Sheets](download (3).jpeg)
+![V.A.T.A.C.S. — Visual Aid Tools And Character Sheets](Banner.jpeg)
 
 ### Welcome to V.A.T.A.C.S.
 **Visual Aid Tools And Character Sheets** is an open-source collection of voice-guided, high-contrast tabletop RPG character builders designed for blind, low-vision, and accessibility-focused players.
